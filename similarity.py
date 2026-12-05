@@ -1,7 +1,6 @@
 import re
 import numpy as np
 
-
 class SimilarityChecker:
     """Calculates Jaccard similarity between documents."""
 
