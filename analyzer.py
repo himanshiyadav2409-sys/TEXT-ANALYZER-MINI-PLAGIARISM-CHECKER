@@ -1,7 +1,6 @@
 import re
 from collections import Counter
 
-
 class TextAnalyzer:
     """Performs basic analysis on a piece of text."""
 
