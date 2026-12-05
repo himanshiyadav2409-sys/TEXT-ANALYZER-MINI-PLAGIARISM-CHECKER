@@ -1,7 +1,6 @@
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-
 def show_word_chart(word_counts):
     if not word_counts:
         print("There are no words to display.")
