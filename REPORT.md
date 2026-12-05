@@ -1,5 +1,6 @@
 # Project Report: Text Analyzer / Mini Plagiarism Checker
 
+
 ## Aim
 To create a Python program that reads text documents, finds common text patterns and checks how similar two or more documents are.
 
