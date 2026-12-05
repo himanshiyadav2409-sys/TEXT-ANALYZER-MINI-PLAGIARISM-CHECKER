@@ -4,7 +4,6 @@ from similarity import SimilarityChecker
 from visualizer import show_word_chart, show_similarity_heatmap
 import os
 
-
 def print_line():
     print("-" * 55)
 
