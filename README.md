@@ -2,8 +2,7 @@
 
 A small Python project that reads text files and checks a few useful text patterns. It can count words, find palindrome words, detect repeated sentences and compare documents using Jaccard similarity.
 
-## What it can do
-
+## What it can do 
 - Read `.txt` files with a `Document` class.
 - Show total words, unique words and sentence count.
 - Display the most common words.
